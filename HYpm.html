@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>한양대학교 ERICA | 개인 맞춤형 전공</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: #f3f4f8;
+      display: flex;
+      justify-content: center;
+    }
+
+    /* UI 전체 랩퍼 – 이미지 실제 크기와 동일하게 고정 */
+    .ui-wrap {
+      position: relative;
+      width: 2048px;     /* 이미지 가로 px */
+      height: 1152px;    /* 이미지 세로 px */
+      overflow: hidden;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+      background: #fff;
+    }
+
+    .ui-img {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .click-area {
+      position: absolute;
+      cursor: pointer;
+      background: rgba(0,0,0,0);               /* 평소엔 투명 */
+      transition: background 0.12s ease-out;
+    }
+
+    /* 마우스 올렸을 때 연한 한양 블루 */
+    .click-area:hover {
+      background: rgba(29,36,117,0.08);        /* #1D2475 + 투명도 */
+    }
+
+    /* 클릭 눌렀을 때 조금 더 진하게 */
+    .click-area:active {
+      background: rgba(29,36,117,0.20);
+    }
+  </style>
+</head>
+<body>
+  <div class="ui-wrap">
+    <!-- 네가 만든 원본 UI 이미지 (주황 박스 없는 버전) -->
+    <img src="hyu-ui-main.png" alt="개인 맞춤형 전공 UI" class="ui-img">
+
+    <!-- ===== 상단 카드 4개 ===== -->
+    <!-- 커리큘럼 조회 -->
+    <a href="curriculum.html"
+       class="click-area"
+       style="left:90px; top:572px; width:347px; height:274px;"></a>
+
+    <!-- 온라인 수강하기 -->
+    <a href="online-class.html"
+       class="click-area"
+       style="left:589px; top:572px; width:347px; height:274px;"></a>
+
+    <!-- 멘토 면담 신청 -->
+    <a href="mentor-apply.html"
+       class="click-area"
+       style="left:1083px; top:572px; width:347px; height:274px;"></a>
+
+    <!-- 이수현황 조회 -->
+    <a href="status.html"
+       class="click-area"
+       style="left:1579px; top:572px; width:347px; height:274px;"></a>
+
+    <!-- ===== 하단 바 4개 ===== -->
+    <!-- AI적성검사 -->
+    <a href="ai-test.html"
+       class="click-area"
+       style="left:90px; top:983px; width:347px; height:72px;"></a>
+
+    <!-- 커리큘럼 수정 -->
+    <a href="curriculum-edit.html"
+       class="click-area"
+       style="left:581px; top:981px; width:347px; height:73px;"></a>
+
+    <!-- 멘토진 -->
+    <a href="mentor-list.html"
+       class="click-area"
+       style="left:1079px; top:983px; width:348px; height:72px;"></a>
+
+    <!-- 문의하기 -->
+    <a href="contact.html"
+       class="click-area"
+       style="left:1581px; top:981px; width:347px; height:73px;"></a>
+  </div>
+</body>
+</html>
